@@ -4,10 +4,7 @@ import BiodataDiri from './components/BiodataDiri'
 
 function App() {
   return (
-    <main>
-      <h1 style={{ textAlign: 'center', marginTop: '20px' }}>
-        Project: Nafisa-AbstractSky
-      </h1>
+    <main className="app-root">
       <BiodataDiri />
     </main>
   )

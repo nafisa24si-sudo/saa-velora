@@ -1,13 +1,14 @@
 import './BiodataDiri.css'
+import fotoNafisa from '../assets/foto.jpg'
 
 function Name() {
-  return <h1 className="biodata-name">Nafisa "Nafi" (alias Abstract Sky)</h1>
+  return <h1 className="biodata-name">Nafisa Tahera</h1>
 }
 
 function ProfilePhoto() {
   return (
     <div className="biodata-photo">
-      <img src="https://via.placeholder.com/160" alt="Nafisa" />
+      <img src="/foto.jpg" width="150" alt="Foto Nafisa" />
     </div>
   )
 }
@@ -16,21 +17,16 @@ function About() {
   return (
     <section className="biodata-card">
       <h2>Tentang Saya</h2>
-      <p>Saya sedang belajar React dan membuat portofolio pribadi sebagai tugas.</p>
+      <p>Saya Nafisa Tahera, lahir tahun 2006 di Rokan Hilir. Saat ini saya mahasiswa D4 Sistem Informasi (Prodi: Sistem Informasi) generasi 24 di Politeknik Caltex Riau.</p>
     </section>
   )
 }
 
 function Skills() {
-  const skillList = ['React', 'HTML', 'CSS', 'JavaScript', 'Git', 'Vite']
   return (
     <section className="biodata-card">
-      <h3>Skill Utama</h3>
-      <ul>
-        {skillList.map((skill) => (
-          <li key={skill}>{skill}</li>
-        ))}
-      </ul>
+      <h3>NIM</h3>
+      <p>2457301106</p>
     </section>
   )
 }
@@ -39,29 +35,37 @@ function Education() {
   return (
     <section className="biodata-card">
       <h3>Pendidikan</h3>
-      <p>SMA - SMAN 1 Jakarta (2020-2023)</p>
+      <p>Politeknik Caltex Riau</p>
+      <p>Program Studi: Sistem Informasi</p>
     </section>
   )
 }
 
-function Projects() {
+function Hobbies() {
   return (
     <section className="biodata-card">
-      <h3>Proyek</h3>
-      <ol>
-        <li>Website Portofolio React</li>
-        <li>Aplikasi TodoList Vite</li>
-      </ol>
+      <h3>Hobi</h3>
+      <ul>
+        <li>Badminton</li>
+        <li>Membaca</li>
+      </ul>
     </section>
   )
 }
 
 function Contact() {
   return (
-    <section className="biodata-card">
+    <section className="biodata-card biodata-contact">
       <h3>Kontak</h3>
-      <p>Email: nafisa@example.com</p>
-      <p>LinkedIn: linkedin.com/in/nafisa</p>
+      <p>
+        <span role="img" aria-label="gmail">✉️</span> Gmail: <a href="mailto:nafisa24si@mahasiswa.pcr.ac.id">nafisa24si@mahasiswa.pcr.ac.id</a>
+      </p>
+      <p>
+        <span role="img" aria-label="instagram">📸</span> Instagram: <a href="https://instagram.com/nafisa.ie" target="_blank" rel="noreferrer">@nafisa.ie</a>
+      </p>
+      <p>
+        <span role="img" aria-label="phone">📞</span> WhatsApp: +62 812-3456-7890
+      </p>
     </section>
   )
 }
@@ -74,7 +78,7 @@ function BiodataDiri() {
       <About />
       <Skills />
       <Education />
-      <Projects />
+      <Hobbies />
       <Contact />
     </article>
   )
