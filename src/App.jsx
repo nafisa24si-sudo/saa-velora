@@ -1,14 +1,11 @@
 import './App.css'
 import './Style/custom.css'
-import BiodataDiri from './components/BiodataDiri'
+import LaundryBookingForm from './components/LaundryBookingForm'
 
 function App() {
   return (
-    <main>
-      <h1 style={{ textAlign: 'center', marginTop: '20px' }}>
-        Project: Nafisa-AbstractSky
-      </h1>
-      <BiodataDiri />
+    <main className="app-root">
+      <LaundryBookingForm />
     </main>
   )
 }

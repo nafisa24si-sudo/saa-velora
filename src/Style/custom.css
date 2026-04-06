@@ -5,13 +5,28 @@ body {
 }
 
 #root {
-  padding: 15px;
+  padding: 16px;
 }
 
-h1,h2,h3 {
+.app-root {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.app-title {
+  text-align: center;
+  color: #ad1457;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+h1, h2, h3 {
   font-family: 'Poppins', sans-serif;
 }
 
 .biodata-container {
-  border: 2px dashed #805ad5;
+  border: 2px dashed #ff91b9;
 }
