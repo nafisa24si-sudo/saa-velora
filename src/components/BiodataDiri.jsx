@@ -8,7 +8,11 @@ function Name() {
 function ProfilePhoto() {
   return (
     <div className="biodata-photo">
+<<<<<<< HEAD
       <img src="/foto.jpg" width="150" alt="Foto Nafisa" />
+=======
+      <img src={fotoNafisa} width="150" alt="Foto Nafisa" />
+>>>>>>> 76183d8f1b25f6595a966b39f1fb6ac0ffcb232a
     </div>
   )
 }
@@ -22,7 +26,11 @@ function About() {
   )
 }
 
+<<<<<<< HEAD
 function Skills() {
+=======
+function StudentId() {
+>>>>>>> 76183d8f1b25f6595a966b39f1fb6ac0ffcb232a
   return (
     <section className="biodata-card">
       <h3>NIM</h3>
@@ -76,7 +84,7 @@ function BiodataDiri() {
       <ProfilePhoto />
       <Name />
       <About />
-      <Skills />
+      <StudentId />
       <Education />
       <Hobbies />
       <Contact />
@@ -84,3 +92,7 @@ function BiodataDiri() {
   )
 }
 
+<<<<<<< HEAD
+=======
+export default BiodataDiri
+>>>>>>> 76183d8f1b25f6595a966b39f1fb6ac0ffcb232a
